@@ -1,0 +1,13 @@
+imu_publisher_node:
+  ros__parameters:
+    frame_id: "imu_link"
+    publish_frequency: 100.0
+    i2c_device: "/dev/i2c-1"
+    mpu_address: 0x68
+    calibration_samples: 512
+    madgwick_beta: 0.1
+    
+    # Covariance values
+    orientation_covariance: [0.01, 0.0, 0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.01]
+    angular_velocity_covariance: [0.01, 0.0, 0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.01]
+    linear_acceleration_covariance: [0.01, 0.0, 0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.01]
